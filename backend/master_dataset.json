@@ -1,0 +1,64 @@
+{
+    "ipc": [
+        {
+            "section": "IPC 379",
+            "title": "Theft",
+            "description": "Whoever intends to take dishonestly any movable property out of the possession of any person without consent.",
+            "punishment": "Up to 3 years imprisonment or fine or both"
+        },
+        {
+            "section": "IPC 420",
+            "title": "Cheating and dishonestly inducing delivery of property",
+            "description": "Whoever cheats and thereby dishonestly induces the person deceived to deliver any property.",
+            "punishment": "Up to 7 years imprisonment and fine"
+        },
+        {
+            "section": "IPC 406",
+            "title": "Criminal breach of trust",
+            "description": "Whoever commits criminal breach of trust shall be punished.",
+            "punishment": "Up to 3 years imprisonment or fine or both"
+        }
+    ],
+    "qa": [
+        {
+            "question": "What is IPC 420?",
+            "answer": "IPC Section 420 deals with cheating and dishonestly inducing delivery of property."
+        },
+        {
+            "question": "What should I do if someone steals my phone?",
+            "answer": "You should file an FIR under IPC Section 379 at the nearest police station."
+        },
+        {
+            "question": "Can police arrest without warrant?",
+            "answer": "Yes, police can arrest without warrant in cognizable offenses."
+        }
+    ],
+    "procedures": [
+        {
+            "topic": "How to file FIR",
+            "steps": "Visit nearest police station; Provide complaint; FIR is registered; Collect FIR copy"
+        },
+        {
+            "topic": "Report cybercrime",
+            "steps": "Visit cybercrime.gov.in; Register complaint; Upload evidence; Submit form"
+        },
+        {
+            "topic": "Lost mobile complaint",
+            "steps": "Provide IMEI number; File complaint; Track using CEIR portal"
+        }
+    ],
+    "scams": [
+        {
+            "message": "You won ₹10 lakh! Click here to claim.",
+            "label": "scam"
+        },
+        {
+            "message": "Your OTP is 123456. Do not share.",
+            "label": "safe"
+        },
+        {
+            "message": "Urgent: Your bank account will be blocked. Click link.",
+            "label": "scam"
+        }
+    ]
+}

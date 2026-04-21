@@ -1,0 +1,16 @@
+FIR_ID,Date,Police_Station,District,State,Complainant_Name,Gender,Age,Incident_Type,IPC_Sections,Incident_Location,Description,Accused_Known,Arrest_Made,Charge_Sheet_Filed
+1001,2025-01-12,Model Town,Ludhiana,Punjab,Rajesh Kumar,Male,34,Theft,379,Market Road,"Mobile phone stolen from shop",No,No,No
+1002,2025-01-15,Civil Lines,Amritsar,Punjab,Simran Kaur,Female,28,Assault,351;323,Near Bus Stand,"Physical altercation with neighbor",Yes,Yes,Yes
+1003,2025-01-18,City Police Station,Jalandhar,Punjab,Amit Sharma,Male,45,Fraud,420,Bank Area,"Online banking fraud of INR 50,000",No,No,No
+1004,2025-01-20,Sector 17,Chandigarh,Chandigarh,Neha Verma,Female,31,Harassment,354A,Office Complex,"Workplace harassment complaint",Yes,No,No
+1005,2025-01-25,Industrial Area,Ludhiana,Punjab,Manpreet Singh,Male,39,Robbery,392,Factory Zone,"Cash robbed at knifepoint",No,No,No
+1006,2025-02-01,Sadar Police Station,Patiala,Punjab,Pooja Sharma,Female,26,Domestic Violence,498A,Residential Area,"Cruelty by husband and in-laws",Yes,Yes,Yes
+1007,2025-02-05,City Station,Bathinda,Punjab,Gurpreet Singh,Male,50,Missing Person,,Bus Stand,"Minor boy reported missing",No,No,No
+1008,2025-02-10,Cantt Police Station,Jalandhar,Punjab,Ritika Jain,Female,22,Stalking,354D,College Area,"Repeated पीछा and messages",Yes,No,No
+1009,2025-02-14,Division No. 3,Ludhiana,Punjab,Sandeep Kumar,Male,29,Cyber Crime,66 IT Act,Online,"Fake job scam via email",No,No,No
+1010,2025-02-18,Central Station,Amritsar,Punjab,Karan Mehta,Male,41,Accident,279;304A,Highway,"Road accident causing death",No,Yes,Yes
+1011,2025-02-20,Sector 22,Chandigarh,Chandigarh,Anjali Gupta,Female,35,Theft,380,Apartment,"Jewelry stolen from home",No,No,No
+1012,2025-02-25,Sadar Station,Patiala,Punjab,Harpreet Kaur,Female,30,Rape,376,Village Area,"Sexual assault complaint",Yes,Yes,No
+1013,2025-03-01,City Police Station,Jalandhar,Punjab,Rohit Arora,Male,27,Fraud,420,Online,"UPI scam reported",No,No,No
+1014,2025-03-05,Model Town,Ludhiana,Punjab,Sonia Kapoor,Female,38,Cheating,417,Business Area,"Business partner fraud",Yes,No,No
+1015,2025-03-10,Civil Lines,Amritsar,Punjab,Deepak Verma,Male,33,Assault,323,Street,"Fight with unknown person",No,No,No

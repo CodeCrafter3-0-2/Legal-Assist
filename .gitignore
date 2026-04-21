@@ -1,0 +1,24 @@
+.DS_Store
+*.log
+
+# Python cache/bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+env/
+venv/
+.venv/
+backend/env/
+node_modules/
+nyaayan-bot/node_modules/
+
+# Notebook and local editor artifacts
+.ipynb_checkpoints/
+.idea/
+.vscode/
